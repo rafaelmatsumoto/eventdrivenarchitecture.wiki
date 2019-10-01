@@ -30,3 +30,7 @@ gem install bundler
 ```sh
 rbenv rehash
 ```
+
+# Documentação
+
+* [Ruby](https://ruby-doc.com/docs/ProgrammingRuby/)
