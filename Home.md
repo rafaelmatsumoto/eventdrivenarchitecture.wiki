@@ -34,3 +34,17 @@ rbenv rehash
 # Documentação
 
 * [Ruby](https://ruby-doc.com/docs/ProgrammingRuby/)
+
+# Mailcatcher
+
+* SMTP utilizado para enviar e-mails
+
+* [Mailcatcher Repo](https://github.com/sj26/mailcatcher)
+
+```sh
+gem install mailcatcher
+```
+```sh
+mailcatcher
+```
+_Observação: Não colocar a gem mailcatcher no Gemfile por questões de conflito_
