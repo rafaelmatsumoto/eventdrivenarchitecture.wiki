@@ -50,3 +50,7 @@ gem install mailcatcher
 mailcatcher
 ```
 _Observação: Não colocar a gem mailcatcher no Gemfile por questões de conflito_
+
+E-Book Grátis:
+
+https://www.confluent.io/thank-you/designing-event-driven-systems/
